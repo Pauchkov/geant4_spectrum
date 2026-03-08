@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/ActionInitialization.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/ActionInitialization.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/ActionInitialization.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/ActionInitialization.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/DetectorConstruction.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/DetectorConstruction.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/DetectorConstruction.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/DetectorConstruction.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/EventAction.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/EventAction.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/EventAction.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/EventAction.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/PrimaryGeneratorAction.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/PrimaryGeneratorAction.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/PrimaryGeneratorAction.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/PrimaryGeneratorAction.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/RunAction.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/RunAction.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/RunAction.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/RunAction.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/SteppingAction.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/SteppingAction.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/SteppingAction.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/SteppingAction.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/VoxelSD.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/VoxelSD.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/VoxelSD.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/VoxelSD.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DG4LIB_BUILD_DLL -DG4UI_USE_QT -DG4VIS_USE_OPENGLQT -DG4VIS_USE_OPENGLX -DG4VIS_USE_RAYTRACERX -DG4VIS_USE_TOOLSSG_QT_GLES -DG4VIS_USE_TOOLSSG_QT_ZB -DG4VIS_USE_TOOLSSG_X11_GLES -DG4VIS_USE_TOOLSSG_X11_ZB -DPTL_BUILD_DLL -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /home/legelewen/Software/Geant4/geant4-v11.3.2-install/include/Geant4 -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumSim.dir/src/main.cc.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/main.cc\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/main.cc",
+  "output": "CMakeFiles/SpectrumSim.dir/src/main.cc.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427/SpectrumQtGui_autogen/include\" -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumQtGui.dir/SpectrumQtGui_autogen/mocs_compilation.cpp.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427/SpectrumQtGui_autogen/mocs_compilation.cpp\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427/SpectrumQtGui_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/SpectrumQtGui.dir/SpectrumQtGui_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DROOT_SUPPORT_CLAD -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5427/SpectrumQtGui_autogen/include\" -I\"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/include\" -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /home/legelewen/Software/root/root_install/include -std=gnu++17 -fPIC -o CMakeFiles/SpectrumQtGui.dir/src/QtGuiApp.cpp.o -c \"/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/QtGuiApp.cpp\"",
+  "file": "/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/src/QtGuiApp.cpp",
+  "output": "CMakeFiles/SpectrumQtGui.dir/src/QtGuiApp.cpp.o"
+}
+]

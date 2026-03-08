@@ -1,0 +1,14 @@
+/run/initialize
+
+/vis/open OGL 800x800-0+0
+/vis/viewer/set/autoRefresh true
+
+/vis/drawVolume
+/vis/scene/add/axes 0 0 0 10 cm
+
+/vis/viewer/set/style surface
+
+/vis/viewer/set/viewpointThetaPhi 75 30 deg
+/vis/viewer/set/projection orthographic
+
+/vis/viewer/update

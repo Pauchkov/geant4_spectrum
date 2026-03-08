@@ -1,0 +1,10 @@
+build/
+release/
+release_final/
+b*/
+project/
+rel/
+*.root
+*.csv
+*.png
+*.py~

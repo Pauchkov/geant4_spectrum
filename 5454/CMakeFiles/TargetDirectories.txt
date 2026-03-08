@@ -1,0 +1,6 @@
+/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5454/CMakeFiles/SpectrumSim.dir
+/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5454/CMakeFiles/SpectrumQtGui.dir
+/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5454/CMakeFiles/edit_cache.dir
+/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5454/CMakeFiles/rebuild_cache.dir
+/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5454/CMakeFiles/SpectrumQtGui_autogen_timestamp_deps.dir
+/home/legelewen/Загрузки/Telegram Desktop/Projects/geant4_spectrum/5454/CMakeFiles/SpectrumQtGui_autogen.dir

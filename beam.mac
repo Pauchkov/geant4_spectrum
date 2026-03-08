@@ -1,0 +1,14 @@
+/control/verbose 1
+/run/verbose 1
+
+/run/initialize
+
+/src/energy 2.45 MeV
+/src/alpha  10 deg
+
+/src/print
+
+/control/alias N 100000
+# /run/beamOn 100000
+
+/run/beamOn {N}
