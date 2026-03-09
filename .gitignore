@@ -4,6 +4,10 @@ release_final/
 b*/
 project/
 rel/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.clangd/
 *.root
 *.csv
 *.png
